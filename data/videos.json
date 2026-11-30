@@ -3,19 +3,28 @@
   "channelTitle": "Loopsely",
   "subscribers": "98 subscribers",
   "source": "scrape",
-  "updated": "2026-11-28T15:01:15.206Z",
-  "count": 153,
+  "updated": "2026-11-30T18:19:47.109Z",
+  "count": 154,
   "counts": {
+    "live": 113,
     "short": 32,
-    "live": 112,
     "video": 9
   },
   "videos": [
     {
+      "id": "UfNoB1EWxIs",
+      "type": "live",
+      "title": "MANDATE ENCAMPMENT | 🔴LIVE PHANTOM BLADE ZERO",
+      "views": 0,
+      "published": "2026-11-30T18:19:47.108Z",
+      "seconds": 0,
+      "thumb": "https://i.ytimg.com/vi/UfNoB1EWxIs/hq720.jpg?v=6b0da365&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCeUjk2KEzkR-7uHtyYUiZNC0gyeA"
+    },
+    {
       "id": "z7mC5XqQ0XU",
       "type": "short",
       "title": "I DID IT MY WAY  #valorant #gaming #valorantclips",
-      "views": 2700,
+      "views": 13000,
       "published": "2026-11-27T16:07:24.433Z",
       "seconds": 0,
       "thumb": "https://i.ytimg.com/vi/z7mC5XqQ0XU/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDisMP-O72XXPGlz5durnm9O4uaKw"
@@ -24,7 +33,7 @@
       "id": "iIEyp9dBteU",
       "type": "live",
       "title": "Pangzhen |🔴LIVE PHANTOM BLADE ZERO",
-      "views": 210,
+      "views": 211,
       "published": "2026-11-25T16:46:49.386Z",
       "seconds": 33722,
       "thumb": "https://i.ytimg.com/vi/iIEyp9dBteU/hq720.jpg?v=6b06f027&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDdFlB8UuswJcNg7AHqY0dCz2W3pQ"
@@ -510,7 +519,7 @@
       "id": "b2wkBY29pJc",
       "type": "short",
       "title": "GOOD LUCK TO HER LOVE #phantombladezero #gaming #shorts",
-      "views": 67,
+      "views": 76,
       "published": "2026-11-19T00:19:56-08:00",
       "seconds": 166,
       "thumb": "https://i.ytimg.com/vi/b2wkBY29pJc/sardefault.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCJcnX8is0mM_9Lhhi9-ABLTjT_LA"
@@ -852,7 +861,7 @@
       "id": "MsRHl1MwUdI",
       "type": "short",
       "title": "Average Swiftplay Shenanigans in Valorant 💀 #valorant #valorantclips #gaming",
-      "views": 65,
+      "views": 67,
       "published": "2026-09-27T21:34:20-07:00",
       "seconds": 62,
       "thumb": "https://i.ytimg.com/vi/MsRHl1MwUdI/hq720.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLAeTKsxBcxHR5Li0nRk-hWBwX4OLw"
@@ -933,7 +942,7 @@
       "id": "Wdnpuz4x43w",
       "type": "short",
       "title": "16th ACE OF THIS ACT  #valorant #gaming #valorantclip",
-      "views": 538,
+      "views": 542,
       "published": "2026-09-21T13:43:29-07:00",
       "seconds": 67,
       "thumb": "https://i.ytimg.com/vi/Wdnpuz4x43w/hq720.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLAEe1btZY683dLz671mBQGJ-46n3g"
@@ -951,7 +960,7 @@
       "id": "4TNObIfsOag",
       "type": "video",
       "title": "Defeating Taurus, Shidou & Nue Malefact | Beast of Reincarnation Gameplay Part 5",
-      "views": 69,
+      "views": 72,
       "published": "2026-09-20T08:26:51-07:00",
       "seconds": 5649,
       "thumb": "https://i.ytimg.com/vi/4TNObIfsOag/maxresdefault.jpg"
@@ -987,7 +996,7 @@
       "id": "mxJ5rna53EY",
       "type": "short",
       "title": "WHEN THE ROUND CLUTCHES ITSELF #valorant #valorantclips #gaming",
-      "views": 586,
+      "views": 589,
       "published": "2026-09-17T23:57:34-07:00",
       "seconds": 28,
       "thumb": "https://i.ytimg.com/vi/mxJ5rna53EY/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCUTDOrBMmvOoPyPrP_DUuxqmuO-w"
@@ -1068,7 +1077,7 @@
       "id": "O-15ugaLf54",
       "type": "video",
       "title": "Stop Dying to the Tiger Bosses! Complete Combat Guide | Black Myth: Wukong #BlackMythWukong",
-      "views": 322,
+      "views": 323,
       "published": "2026-09-11T07:12:21-07:00",
       "seconds": 781,
       "thumb": "https://i.ytimg.com/vi/O-15ugaLf54/maxresdefault.jpg"
@@ -1284,7 +1293,7 @@
       "id": "G5a1yg_46b0",
       "type": "video",
       "title": "BLACK MYTH: WUKONG - EASILY CLEAR GAUNTLET OF LEGENDS",
-      "views": 8600,
+      "views": 8700,
       "published": "2026-07-29T01:20:02-07:00",
       "seconds": 1104,
       "thumb": "https://i.ytimg.com/vi/G5a1yg_46b0/maxresdefault.jpg"
