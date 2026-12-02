@@ -3,21 +3,39 @@
   "channelTitle": "Loopsely",
   "subscribers": "98 subscribers",
   "source": "scrape",
-  "updated": "2026-11-30T18:19:47.109Z",
-  "count": 154,
+  "updated": "2026-12-02T01:10:14.132Z",
+  "count": 156,
   "counts": {
-    "live": 113,
-    "short": 32,
+    "short": 33,
+    "live": 114,
     "video": 9
   },
   "videos": [
     {
+      "id": "SSIZIWc9tj4",
+      "type": "short",
+      "title": "HOPE  #gaming #valorant #shorts",
+      "views": 1200,
+      "published": "2026-12-02T01:10:14.131Z",
+      "seconds": 0,
+      "thumb": "https://i.ytimg.com/vi/SSIZIWc9tj4/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLB9yYZUllWS8yTWrAJWSEs7D_4NCg"
+    },
+    {
+      "id": "7xRtFvKhQZk",
+      "type": "live",
+      "title": "MEIGU LAKE | 🔴LIVE PHANTOM BLADE ZERO",
+      "views": 105,
+      "published": "2026-12-01T21:10:08.897Z",
+      "seconds": 14551,
+      "thumb": "https://i.ytimg.com/vi/7xRtFvKhQZk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBX2RXbqhvAt71nnRLPFX6_32NMjA"
+    },
+    {
       "id": "UfNoB1EWxIs",
       "type": "live",
       "title": "MANDATE ENCAMPMENT | 🔴LIVE PHANTOM BLADE ZERO",
-      "views": 0,
+      "views": 73,
       "published": "2026-11-30T18:19:47.108Z",
-      "seconds": 0,
+      "seconds": 14818,
       "thumb": "https://i.ytimg.com/vi/UfNoB1EWxIs/hq720.jpg?v=6b0da365&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCeUjk2KEzkR-7uHtyYUiZNC0gyeA"
     },
     {
@@ -33,7 +51,7 @@
       "id": "iIEyp9dBteU",
       "type": "live",
       "title": "Pangzhen |🔴LIVE PHANTOM BLADE ZERO",
-      "views": 211,
+      "views": 212,
       "published": "2026-11-25T16:46:49.386Z",
       "seconds": 33722,
       "thumb": "https://i.ytimg.com/vi/iIEyp9dBteU/hq720.jpg?v=6b06f027&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDdFlB8UuswJcNg7AHqY0dCz2W3pQ"
@@ -519,7 +537,7 @@
       "id": "b2wkBY29pJc",
       "type": "short",
       "title": "GOOD LUCK TO HER LOVE #phantombladezero #gaming #shorts",
-      "views": 76,
+      "views": 77,
       "published": "2026-11-19T00:19:56-08:00",
       "seconds": 166,
       "thumb": "https://i.ytimg.com/vi/b2wkBY29pJc/sardefault.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCJcnX8is0mM_9Lhhi9-ABLTjT_LA"
@@ -933,7 +951,7 @@
       "id": "nCvIT2V0HF8",
       "type": "live",
       "title": "Can I Beat Every Minecraft Boss LIVE? 🔴 Wither, Warden, Elder Guardian & Ender Dragon",
-      "views": 211,
+      "views": 212,
       "published": "2026-09-22T06:30:40+00:00",
       "seconds": 14311,
       "thumb": "https://i.ytimg.com/vi/nCvIT2V0HF8/maxresdefault.jpg?v=6ab22080"
@@ -1311,7 +1329,7 @@
       "id": "hNVsLrEmquQ",
       "type": "short",
       "title": "INSANE ATTACK SPEED AND LIFE STEAL BUILD VS LORT FINAL BOSS #LORT #gaming",
-      "views": 360,
+      "views": 361,
       "published": "2026-07-20T23:35:06-07:00",
       "seconds": 157,
       "thumb": "https://i.ytimg.com/vi/hNVsLrEmquQ/oardefault.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBeJeaknBP_Q4A1rz0-HYKwVsgGVQ"
