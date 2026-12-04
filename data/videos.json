@@ -1,16 +1,25 @@
 {
   "channelId": "UCjGkhRhs6k7LJ-dIdp3e-IA",
   "channelTitle": "Loopsely",
-  "subscribers": "98 subscribers",
+  "subscribers": "99 subscribers",
   "source": "scrape",
-  "updated": "2026-12-03T06:12:35.209Z",
-  "count": 156,
+  "updated": "2026-12-04T14:18:15.626Z",
+  "count": 157,
   "counts": {
+    "live": 115,
     "short": 33,
-    "live": 114,
     "video": 9
   },
   "videos": [
+    {
+      "id": "UxleuOHI234",
+      "type": "live",
+      "title": "MOUNTAIN OF IMPRISONMENT | 🔴LIVE PHANTOM BLADE ZERO",
+      "views": 82,
+      "published": "2026-12-03T14:18:10.617Z",
+      "seconds": 10171,
+      "thumb": "https://i.ytimg.com/vi/UxleuOHI234/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdU0yBltRSxSBYX3_ZxHgvifZlbw"
+    },
     {
       "id": "SSIZIWc9tj4",
       "type": "short",
@@ -24,7 +33,7 @@
       "id": "7xRtFvKhQZk",
       "type": "live",
       "title": "MEIGU LAKE | 🔴LIVE PHANTOM BLADE ZERO",
-      "views": 114,
+      "views": 116,
       "published": "2026-12-01T21:10:08.897Z",
       "seconds": 14551,
       "thumb": "https://i.ytimg.com/vi/7xRtFvKhQZk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBX2RXbqhvAt71nnRLPFX6_32NMjA"
@@ -33,7 +42,7 @@
       "id": "UfNoB1EWxIs",
       "type": "live",
       "title": "MANDATE ENCAMPMENT | 🔴LIVE PHANTOM BLADE ZERO",
-      "views": 73,
+      "views": 77,
       "published": "2026-11-30T18:19:47.108Z",
       "seconds": 14818,
       "thumb": "https://i.ytimg.com/vi/UfNoB1EWxIs/hq720.jpg?v=6b0da365&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCeUjk2KEzkR-7uHtyYUiZNC0gyeA"
@@ -699,7 +708,7 @@
       "id": "YLHlGxI9c7o",
       "type": "live",
       "title": "🔴LIVE VALORANT | WHILE EVERYONE IS PLAYING GARBA I'm PLAYING VALORANT",
-      "views": 99,
+      "views": 100,
       "published": "2026-10-18T03:46:28+00:00",
       "seconds": 9473,
       "thumb": "https://i.ytimg.com/vi/YLHlGxI9c7o/maxresdefault.jpg?v=6ad44101"
@@ -1383,7 +1392,7 @@
       "id": "hfBdx6I4mQY",
       "type": "short",
       "title": "Yellow Loong CAN'T Touch Me 😤 Damage Reduction Build | Black Myth Wukong #blackmythwukonggameplay",
-      "views": 853,
+      "views": 856,
       "published": "2026-07-01T00:16:05-07:00",
       "seconds": 154,
       "thumb": "https://i.ytimg.com/vi/hfBdx6I4mQY/oardefault.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLC3t26WMUHIyWPmDB7pzQxR1VqnQg"
