@@ -1,16 +1,34 @@
 {
   "channelId": "UCjGkhRhs6k7LJ-dIdp3e-IA",
   "channelTitle": "Loopsely",
-  "subscribers": "99 subscribers",
+  "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-05T15:11:48.022Z",
-  "count": 157,
+  "updated": "2026-12-06T15:14:06.860Z",
+  "count": 159,
   "counts": {
-    "live": 115,
-    "short": 33,
+    "short": 34,
+    "live": 116,
     "video": 9
   },
   "videos": [
+    {
+      "id": "alhwHQ1sCzY",
+      "type": "short",
+      "title": "WAYLAY AND SHORTY ❤️  #gaming #valorant #valorantclips",
+      "views": 1400,
+      "published": "2026-12-06T15:14:06.859Z",
+      "seconds": 0,
+      "thumb": "https://i.ytimg.com/vi/alhwHQ1sCzY/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD188fzL8oMAUGTaDgKyNMCaol9Gw"
+    },
+    {
+      "id": "vUZdK8nGMjY",
+      "type": "live",
+      "title": "FINE I WILL STREAM VALORANT |🔴LIVE VALORANT",
+      "views": 115,
+      "published": "2026-12-05T22:14:01.942Z",
+      "seconds": 16379,
+      "thumb": "https://i.ytimg.com/vi/vUZdK8nGMjY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA2aRQGZs16V7fOYplx9J8uhDncxw"
+    },
     {
       "id": "UxleuOHI234",
       "type": "live",
@@ -33,7 +51,7 @@
       "id": "7xRtFvKhQZk",
       "type": "live",
       "title": "MEIGU LAKE | 🔴LIVE PHANTOM BLADE ZERO",
-      "views": 116,
+      "views": 114,
       "published": "2026-12-01T21:10:08.897Z",
       "seconds": 14551,
       "thumb": "https://i.ytimg.com/vi/7xRtFvKhQZk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBX2RXbqhvAt71nnRLPFX6_32NMjA"
@@ -708,7 +726,7 @@
       "id": "YLHlGxI9c7o",
       "type": "live",
       "title": "🔴LIVE VALORANT | WHILE EVERYONE IS PLAYING GARBA I'm PLAYING VALORANT",
-      "views": 100,
+      "views": 99,
       "published": "2026-10-18T03:46:28+00:00",
       "seconds": 9473,
       "thumb": "https://i.ytimg.com/vi/YLHlGxI9c7o/maxresdefault.jpg?v=6ad44101"
