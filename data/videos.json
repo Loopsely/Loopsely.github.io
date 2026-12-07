@@ -1,21 +1,48 @@
 {
   "channelId": "UCjGkhRhs6k7LJ-dIdp3e-IA",
   "channelTitle": "Loopsely",
-  "subscribers": null,
+  "subscribers": "101 subscribers",
   "source": "scrape",
-  "updated": "2026-12-06T15:14:06.860Z",
-  "count": 159,
+  "updated": "2026-12-07T18:25:36.074Z",
+  "count": 162,
   "counts": {
+    "live": 119,
     "short": 34,
-    "live": 116,
     "video": 9
   },
   "videos": [
     {
+      "id": "pQUkzwdFYZk",
+      "type": "live",
+      "title": "ALL ROADS LEAD TO VALORANT | 🔴LIVE VALORANT",
+      "views": 0,
+      "published": "2026-12-07T18:25:36.073Z",
+      "seconds": 0,
+      "thumb": "https://i.ytimg.com/vi/pQUkzwdFYZk/hq720.jpg?v=6b16e61c&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDpcgpu_npp3zUkxdDCh7awB8n0bQ"
+    },
+    {
+      "id": "W39V0lu5_s8",
+      "type": "live",
+      "title": "MOUNT SOULREN | 🔴LIVE PHANTOM BLADE ZERO",
+      "views": 93,
+      "published": "2026-12-07T09:25:30.825Z",
+      "seconds": 13051,
+      "thumb": "https://i.ytimg.com/vi/W39V0lu5_s8/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAq20jtjry050zcO6qEbB1TxjEYYw"
+    },
+    {
+      "id": "RpEWQKSB7aw",
+      "type": "live",
+      "title": "MEIGU LAKE  & Pangzhen PART 2 | 🔴LIVE PHANTOM BLADE ZERO",
+      "views": 158,
+      "published": "2026-12-06T21:25:30.825Z",
+      "seconds": 16981,
+      "thumb": "https://i.ytimg.com/vi/RpEWQKSB7aw/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLBs8js83KO5A9Bk73u7NeDsBPfxXw"
+    },
+    {
       "id": "alhwHQ1sCzY",
       "type": "short",
       "title": "WAYLAY AND SHORTY ❤️  #gaming #valorant #valorantclips",
-      "views": 1400,
+      "views": 4200,
       "published": "2026-12-06T15:14:06.859Z",
       "seconds": 0,
       "thumb": "https://i.ytimg.com/vi/alhwHQ1sCzY/oar3.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLD188fzL8oMAUGTaDgKyNMCaol9Gw"
@@ -24,7 +51,7 @@
       "id": "vUZdK8nGMjY",
       "type": "live",
       "title": "FINE I WILL STREAM VALORANT |🔴LIVE VALORANT",
-      "views": 115,
+      "views": 114,
       "published": "2026-12-05T22:14:01.942Z",
       "seconds": 16379,
       "thumb": "https://i.ytimg.com/vi/vUZdK8nGMjY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA2aRQGZs16V7fOYplx9J8uhDncxw"
@@ -33,7 +60,7 @@
       "id": "UxleuOHI234",
       "type": "live",
       "title": "MOUNTAIN OF IMPRISONMENT | 🔴LIVE PHANTOM BLADE ZERO",
-      "views": 82,
+      "views": 83,
       "published": "2026-12-03T14:18:10.617Z",
       "seconds": 10171,
       "thumb": "https://i.ytimg.com/vi/UxleuOHI234/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAdU0yBltRSxSBYX3_ZxHgvifZlbw"
@@ -771,7 +798,7 @@
       "id": "1594iPs7u2A",
       "type": "live",
       "title": "VALORANT BUT I'm A GOOD BOY BECAUSE I ALWAYS SAY WOOF WOOF MOMMY| LIVE",
-      "views": 46,
+      "views": 47,
       "published": "2026-10-12T09:34:48+00:00",
       "seconds": 10111,
       "thumb": "https://i.ytimg.com/vi/1594iPs7u2A/maxresdefault.jpg?v=6acca9a7"
