@@ -1,21 +1,30 @@
 {
   "channelId": "UCjGkhRhs6k7LJ-dIdp3e-IA",
   "channelTitle": "Loopsely",
-  "subscribers": null,
+  "subscribers": "102 subscribers",
   "source": "scrape",
-  "updated": "2026-12-11T22:51:31.291Z",
-  "count": 166,
+  "updated": "2026-12-12T21:37:49.274Z",
+  "count": 167,
   "counts": {
-    "live": 122,
+    "live": 123,
     "short": 35,
     "video": 9
   },
   "videos": [
     {
+      "id": "xleHwtw5h6s",
+      "type": "live",
+      "title": "PHASMOPHOBIA WITH GRANDMA",
+      "views": 56,
+      "published": "2026-12-12T18:32:31.677Z",
+      "seconds": 5996,
+      "thumb": "https://i.ytimg.com/vi/xleHwtw5h6s/hqdefault.jpg?sqp=-oaymwEgCOADEI4CSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xii85f_Aw4Iy-b12AYY4OoEIOCoAQ==&rs=AOn4CLDsvJGG0c_4ofWGDr1UKq0hsAgsoQ&usqp=CCc"
+    },
+    {
       "id": "2WXAoOgM1oA",
       "type": "live",
       "title": "BLOWING MY SHIT SMOOVE OFF | 🔴LIVE VALORANT",
-      "views": 147,
+      "views": 157,
       "published": "2026-12-11T20:51:26.226Z",
       "seconds": 16557,
       "thumb": "https://i.ytimg.com/vi/2WXAoOgM1oA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjbr_DYBhjg6gQg4KgB&rs=AOn4CLAEIpBrW1JP-vClm7_2TKg9ZHOJ7g"
@@ -24,7 +33,7 @@
       "id": "TBpumYqpGO8",
       "type": "live",
       "title": "NIGHT MARKET | 🔴LIVE VALORANT",
-      "views": 193,
+      "views": 196,
       "published": "2026-12-11T10:51:26.227Z",
       "seconds": 15682,
       "thumb": "https://i.ytimg.com/vi/TBpumYqpGO8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi0nO7YBhjg6gQg4KgB&rs=AOn4CLC4MJIzXg_TQhNQvpPHW7Aazg28sg"
@@ -42,7 +51,7 @@
       "id": "YfXliXRYGP4",
       "type": "live",
       "title": "ALL YOU NEED IS VALORANT |🔴LIVE VALORANT",
-      "views": 243,
+      "views": 246,
       "published": "2026-12-09T19:56:48.281Z",
       "seconds": 23486,
       "thumb": "https://i.ytimg.com/vi/YfXliXRYGP4/hq720.jpg?v=6b198f03&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTpuORA7Dkvpue8uIpImpkfrRa2g"
@@ -51,7 +60,7 @@
       "id": "pQUkzwdFYZk",
       "type": "live",
       "title": "ALL ROADS LEAD TO VALORANT | 🔴LIVE VALORANT",
-      "views": 215,
+      "views": 218,
       "published": "2026-12-07T18:25:36.073Z",
       "seconds": 21663,
       "thumb": "https://i.ytimg.com/vi/pQUkzwdFYZk/hq720.jpg?v=6b16e61c&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDpcgpu_npp3zUkxdDCh7awB8n0bQ"
@@ -60,7 +69,7 @@
       "id": "W39V0lu5_s8",
       "type": "live",
       "title": "MOUNT SOULREN | 🔴LIVE PHANTOM BLADE ZERO",
-      "views": 110,
+      "views": 112,
       "published": "2026-12-07T09:25:30.825Z",
       "seconds": 13051,
       "thumb": "https://i.ytimg.com/vi/W39V0lu5_s8/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLAq20jtjry050zcO6qEbB1TxjEYYw"
@@ -69,7 +78,7 @@
       "id": "RpEWQKSB7aw",
       "type": "live",
       "title": "MEIGU LAKE  & Pangzhen PART 2 | 🔴LIVE PHANTOM BLADE ZERO",
-      "views": 157,
+      "views": 158,
       "published": "2026-12-06T21:25:30.825Z",
       "seconds": 16981,
       "thumb": "https://i.ytimg.com/vi/RpEWQKSB7aw/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLBs8js83KO5A9Bk73u7NeDsBPfxXw"
