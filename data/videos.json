@@ -3,19 +3,28 @@
   "channelTitle": "Loopsely",
   "subscribers": "102 subscribers",
   "source": "scrape",
-  "updated": "2026-12-12T21:37:49.274Z",
-  "count": 167,
+  "updated": "2026-12-13T20:53:42.853Z",
+  "count": 168,
   "counts": {
-    "live": 123,
+    "live": 124,
     "short": 35,
     "video": 9
   },
   "videos": [
     {
+      "id": "xN0jRYGwq2w",
+      "type": "live",
+      "title": "IN THIS TOWN I ALWAYS DE-RANK | 🔴LIVE VALORANT",
+      "views": 105,
+      "published": "2026-12-13T11:53:37.947Z",
+      "seconds": 10555,
+      "thumb": "https://i.ytimg.com/vi/xN0jRYGwq2w/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiUrvnYBhjg6gQg4KgB&rs=AOn4CLCMK2JR7QHtEriVUNRJ7IeP4Z6UeQ"
+    },
+    {
       "id": "xleHwtw5h6s",
       "type": "live",
       "title": "PHASMOPHOBIA WITH GRANDMA",
-      "views": 56,
+      "views": 61,
       "published": "2026-12-12T18:32:31.677Z",
       "seconds": 5996,
       "thumb": "https://i.ytimg.com/vi/xleHwtw5h6s/hqdefault.jpg?sqp=-oaymwEgCOADEI4CSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xii85f_Aw4Iy-b12AYY4OoEIOCoAQ==&rs=AOn4CLDsvJGG0c_4ofWGDr1UKq0hsAgsoQ&usqp=CCc"
@@ -51,7 +60,7 @@
       "id": "YfXliXRYGP4",
       "type": "live",
       "title": "ALL YOU NEED IS VALORANT |🔴LIVE VALORANT",
-      "views": 246,
+      "views": 248,
       "published": "2026-12-09T19:56:48.281Z",
       "seconds": 23486,
       "thumb": "https://i.ytimg.com/vi/YfXliXRYGP4/hq720.jpg?v=6b198f03&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTpuORA7Dkvpue8uIpImpkfrRa2g"
@@ -195,7 +204,7 @@
       "id": "Rq9sHwKe3RQ",
       "type": "live",
       "title": "LORT \"Shots and Prayers\" Update is here | LIVE | #LORT #LORTUpdate #Roguelite @gozyx1z ",
-      "views": 130,
+      "views": 131,
       "published": "2026-11-23T17:18:54.873Z",
       "seconds": 12448,
       "thumb": "https://i.ytimg.com/vi/Rq9sHwKe3RQ/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD3Y8WR6sBnRKaiekGOUmuhIycrPQ"
