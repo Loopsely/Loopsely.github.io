@@ -1,21 +1,30 @@
 {
   "channelId": "UCjGkhRhs6k7LJ-dIdp3e-IA",
   "channelTitle": "Loopsely",
-  "subscribers": "102 subscribers",
+  "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-13T20:53:42.853Z",
-  "count": 168,
+  "updated": "2026-12-15T00:30:03.968Z",
+  "count": 169,
   "counts": {
+    "short": 36,
     "live": 124,
-    "short": 35,
     "video": 9
   },
   "videos": [
     {
+      "id": "qXrAtlc5V9Y",
+      "type": "short",
+      "title": "IT DO BE LIKE THAT SOMETIMES  #valorant #valorantclips #shorts",
+      "views": 0,
+      "published": "2026-12-15T00:30:03.967Z",
+      "seconds": 0,
+      "thumb": "https://i.ytimg.com/vi/qXrAtlc5V9Y/hq720.jpg?sqp=-oaymwEdCJUDENAFSFXyq4qpAw8IARUAAIhCcAHAAQbQAQE=&rs=AOn4CLAaxF0I7Ul-kNne4nrvZHhJ2rqp0Q"
+    },
+    {
       "id": "xN0jRYGwq2w",
       "type": "live",
       "title": "IN THIS TOWN I ALWAYS DE-RANK | 🔴LIVE VALORANT",
-      "views": 105,
+      "views": 109,
       "published": "2026-12-13T11:53:37.947Z",
       "seconds": 10555,
       "thumb": "https://i.ytimg.com/vi/xN0jRYGwq2w/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiUrvnYBhjg6gQg4KgB&rs=AOn4CLCMK2JR7QHtEriVUNRJ7IeP4Z6UeQ"
@@ -24,7 +33,7 @@
       "id": "xleHwtw5h6s",
       "type": "live",
       "title": "PHASMOPHOBIA WITH GRANDMA",
-      "views": 61,
+      "views": 62,
       "published": "2026-12-12T18:32:31.677Z",
       "seconds": 5996,
       "thumb": "https://i.ytimg.com/vi/xleHwtw5h6s/hqdefault.jpg?sqp=-oaymwEgCOADEI4CSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xii85f_Aw4Iy-b12AYY4OoEIOCoAQ==&rs=AOn4CLDsvJGG0c_4ofWGDr1UKq0hsAgsoQ&usqp=CCc"
@@ -42,7 +51,7 @@
       "id": "TBpumYqpGO8",
       "type": "live",
       "title": "NIGHT MARKET | 🔴LIVE VALORANT",
-      "views": 196,
+      "views": 197,
       "published": "2026-12-11T10:51:26.227Z",
       "seconds": 15682,
       "thumb": "https://i.ytimg.com/vi/TBpumYqpGO8/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgi0nO7YBhjg6gQg4KgB&rs=AOn4CLC4MJIzXg_TQhNQvpPHW7Aazg28sg"
@@ -60,7 +69,7 @@
       "id": "YfXliXRYGP4",
       "type": "live",
       "title": "ALL YOU NEED IS VALORANT |🔴LIVE VALORANT",
-      "views": 248,
+      "views": 249,
       "published": "2026-12-09T19:56:48.281Z",
       "seconds": 23486,
       "thumb": "https://i.ytimg.com/vi/YfXliXRYGP4/hq720.jpg?v=6b198f03&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBTpuORA7Dkvpue8uIpImpkfrRa2g"
@@ -69,7 +78,7 @@
       "id": "pQUkzwdFYZk",
       "type": "live",
       "title": "ALL ROADS LEAD TO VALORANT | 🔴LIVE VALORANT",
-      "views": 218,
+      "views": 219,
       "published": "2026-12-07T18:25:36.073Z",
       "seconds": 21663,
       "thumb": "https://i.ytimg.com/vi/pQUkzwdFYZk/hq720.jpg?v=6b16e61c&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDpcgpu_npp3zUkxdDCh7awB8n0bQ"
@@ -798,7 +807,7 @@
       "id": "Hm4I8cVmhH4",
       "type": "live",
       "title": "Beating Every Minecraft Boss LIVE? Wither, Warden, Elder Guardian & Ender Dragon @SnigdhaStreams",
-      "views": 156,
+      "views": 157,
       "published": "2026-10-21T15:31:56+00:00",
       "seconds": 16158,
       "thumb": "https://i.ytimg.com/vi/Hm4I8cVmhH4/maxresdefault.jpg?v=6ad8dad9"
@@ -807,7 +816,7 @@
       "id": "YLHlGxI9c7o",
       "type": "live",
       "title": "🔴LIVE VALORANT | WHILE EVERYONE IS PLAYING GARBA I'm PLAYING VALORANT",
-      "views": 99,
+      "views": 100,
       "published": "2026-10-18T03:46:28+00:00",
       "seconds": 9473,
       "thumb": "https://i.ytimg.com/vi/YLHlGxI9c7o/maxresdefault.jpg?v=6ad44101"
@@ -834,7 +843,7 @@
       "id": "3pDjjAcYG7I",
       "type": "live",
       "title": "EXPOLRING THE NEW VALORANT ACT AS I WOULD EXPLORE HER | LIVE",
-      "views": 294,
+      "views": 295,
       "published": "2026-10-13T09:02:22+00:00",
       "seconds": 14380,
       "thumb": "https://i.ytimg.com/vi/3pDjjAcYG7I/maxresdefault.jpg?v=6acdf387"
@@ -870,7 +879,7 @@
       "id": "elighAwKE_0",
       "type": "live",
       "title": "MINECRAFT ON LOW CORTISOL WITH @SnigdhaStreams | LIVE",
-      "views": 77,
+      "views": 78,
       "published": "2026-10-09T15:41:21+00:00",
       "seconds": 7200,
       "thumb": "https://i.ytimg.com/vi/elighAwKE_0/maxresdefault.jpg?v=6ac90b0d"
@@ -915,7 +924,7 @@
       "id": "1agRgc-8mR8",
       "type": "live",
       "title": "DESTROYING MY VALORANT RANK AS SHE DESTROYED ME | LIVE",
-      "views": 120,
+      "views": 121,
       "published": "2026-10-03T15:41:51+00:00",
       "seconds": 12364,
       "thumb": "https://i.ytimg.com/vi/1agRgc-8mR8/maxresdefault.jpg?v=6ac1222b"
@@ -1104,7 +1113,7 @@
       "id": "khPH1Z8Tas8",
       "type": "live",
       "title": "Rank Up Is A Myth | VALORANT Ranked Live With @gozyx1z & @SnigdhaStreams",
-      "views": 63,
+      "views": 64,
       "published": "2026-09-19T15:59:29+00:00",
       "seconds": 9335,
       "thumb": "https://i.ytimg.com/vi/khPH1Z8Tas8/maxresdefault.jpg?v=6aaeb150"
