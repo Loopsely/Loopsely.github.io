@@ -1,16 +1,34 @@
 {
   "channelId": "UCjGkhRhs6k7LJ-dIdp3e-IA",
   "channelTitle": "Loopsely",
-  "subscribers": null,
+  "subscribers": "105 subscribers",
   "source": "scrape",
-  "updated": "2026-12-15T00:30:03.968Z",
-  "count": 169,
+  "updated": "2026-12-16T01:53:40.154Z",
+  "count": 171,
   "counts": {
-    "short": 36,
-    "live": 124,
+    "short": 37,
+    "live": 125,
     "video": 9
   },
   "videos": [
+    {
+      "id": "6jIca64F6m4",
+      "type": "short",
+      "title": "FREAKYLORANT  #valorant #valorantclips #gaming",
+      "views": 0,
+      "published": "2026-12-16T01:53:40.154Z",
+      "seconds": 0,
+      "thumb": "https://i.ytimg.com/vi/6jIca64F6m4/oar2.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLBXHWASqwuIKHS90AeL88U5JUhtBg"
+    },
+    {
+      "id": "uhD67pBC0_o",
+      "type": "live",
+      "title": "LARPING VALORANT | 🔴LIVE VALORANT WITH @SnigdhaStreams AND @gozyx1z ",
+      "views": 161,
+      "published": "2026-12-15T21:53:34.716Z",
+      "seconds": 21200,
+      "thumb": "https://i.ytimg.com/vi/uhD67pBC0_o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZrucJMDBGS2p7bWwV8uxIeXYfQg"
+    },
     {
       "id": "qXrAtlc5V9Y",
       "type": "short",
@@ -24,7 +42,7 @@
       "id": "xN0jRYGwq2w",
       "type": "live",
       "title": "IN THIS TOWN I ALWAYS DE-RANK | 🔴LIVE VALORANT",
-      "views": 109,
+      "views": 110,
       "published": "2026-12-13T11:53:37.947Z",
       "seconds": 10555,
       "thumb": "https://i.ytimg.com/vi/xN0jRYGwq2w/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiUrvnYBhjg6gQg4KgB&rs=AOn4CLCMK2JR7QHtEriVUNRJ7IeP4Z6UeQ"
@@ -78,7 +96,7 @@
       "id": "pQUkzwdFYZk",
       "type": "live",
       "title": "ALL ROADS LEAD TO VALORANT | 🔴LIVE VALORANT",
-      "views": 219,
+      "views": 221,
       "published": "2026-12-07T18:25:36.073Z",
       "seconds": 21663,
       "thumb": "https://i.ytimg.com/vi/pQUkzwdFYZk/hq720.jpg?v=6b16e61c&sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLDpcgpu_npp3zUkxdDCh7awB8n0bQ"
