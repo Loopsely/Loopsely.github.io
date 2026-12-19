@@ -3,19 +3,37 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-18T11:58:03.896Z",
-  "count": 172,
+  "updated": "2026-12-19T11:28:43.442Z",
+  "count": 174,
   "counts": {
-    "live": 126,
+    "live": 128,
     "short": 37,
     "video": 9
   },
   "videos": [
     {
+      "id": "dbm-cZd8yps",
+      "type": "live",
+      "title": "huss huss huss | 🔴LIVE VALORANT",
+      "views": 56,
+      "published": "2026-12-19T10:35:36.517Z",
+      "seconds": 10845,
+      "thumb": "https://i.ytimg.com/vi/dbm-cZd8yps/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlJ6Ssd71y9VXNBHgdsVc34hmzig"
+    },
+    {
+      "id": "MITH0Zdhbrs",
+      "type": "live",
+      "title": "CAN I GET A HOOYAH| 🔴LIVE VALORANT",
+      "views": 63,
+      "published": "2026-12-18T20:28:36.517Z",
+      "seconds": 12754,
+      "thumb": "https://i.ytimg.com/vi/MITH0Zdhbrs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiTSKrb7T9PQ83FegGnLiDCFkR2Q"
+    },
+    {
       "id": "HXhIHLsBa5E",
       "type": "live",
       "title": "NO GYM SO VALORANT | 🔴LIVE VALORANT",
-      "views": 99,
+      "views": 104,
       "published": "2026-12-17T12:21:13.516Z",
       "seconds": 13167,
       "thumb": "https://i.ytimg.com/vi/HXhIHLsBa5E/hq720.jpg?v=6b23c3a9&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYcCOHzeeE4R45N9vrb3HdnO-I0A"
@@ -33,7 +51,7 @@
       "id": "uhD67pBC0_o",
       "type": "live",
       "title": "LARPING VALORANT | 🔴LIVE VALORANT WITH @SnigdhaStreams AND @gozyx1z ",
-      "views": 182,
+      "views": 183,
       "published": "2026-12-15T21:53:34.716Z",
       "seconds": 21200,
       "thumb": "https://i.ytimg.com/vi/uhD67pBC0_o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZrucJMDBGS2p7bWwV8uxIeXYfQg"
