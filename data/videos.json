@@ -3,19 +3,28 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-19T11:28:43.442Z",
-  "count": 174,
+  "updated": "2026-12-20T11:43:15.588Z",
+  "count": 175,
   "counts": {
-    "live": 128,
+    "live": 129,
     "short": 37,
     "video": 9
   },
   "videos": [
     {
+      "id": "dxNEmMuGBVM",
+      "type": "live",
+      "title": "RETURNING TO GENSHIN AFTER A YEAR OR SO | 🔴LIVE GENSHIN IMPACT",
+      "views": 79,
+      "published": "2026-12-19T15:37:37.236Z",
+      "seconds": 7817,
+      "thumb": "https://i.ytimg.com/vi/dxNEmMuGBVM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPNhCZXvH4tv3Rea9Q19N_JkFn9A"
+    },
+    {
       "id": "dbm-cZd8yps",
       "type": "live",
       "title": "huss huss huss | 🔴LIVE VALORANT",
-      "views": 56,
+      "views": 131,
       "published": "2026-12-19T10:35:36.517Z",
       "seconds": 10845,
       "thumb": "https://i.ytimg.com/vi/dbm-cZd8yps/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlJ6Ssd71y9VXNBHgdsVc34hmzig"
@@ -24,7 +33,7 @@
       "id": "MITH0Zdhbrs",
       "type": "live",
       "title": "CAN I GET A HOOYAH| 🔴LIVE VALORANT",
-      "views": 63,
+      "views": 73,
       "published": "2026-12-18T20:28:36.517Z",
       "seconds": 12754,
       "thumb": "https://i.ytimg.com/vi/MITH0Zdhbrs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiTSKrb7T9PQ83FegGnLiDCFkR2Q"
@@ -51,7 +60,7 @@
       "id": "uhD67pBC0_o",
       "type": "live",
       "title": "LARPING VALORANT | 🔴LIVE VALORANT WITH @SnigdhaStreams AND @gozyx1z ",
-      "views": 183,
+      "views": 187,
       "published": "2026-12-15T21:53:34.716Z",
       "seconds": 21200,
       "thumb": "https://i.ytimg.com/vi/uhD67pBC0_o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZrucJMDBGS2p7bWwV8uxIeXYfQg"
@@ -87,7 +96,7 @@
       "id": "2WXAoOgM1oA",
       "type": "live",
       "title": "BLOWING MY SHIT SMOOVE OFF | 🔴LIVE VALORANT",
-      "views": 158,
+      "views": 159,
       "published": "2026-12-11T20:51:26.226Z",
       "seconds": 16557,
       "thumb": "https://i.ytimg.com/vi/2WXAoOgM1oA/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgjbr_DYBhjg6gQg4KgB&rs=AOn4CLAEIpBrW1JP-vClm7_2TKg9ZHOJ7g"
