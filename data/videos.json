@@ -3,19 +3,28 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-20T11:43:15.588Z",
-  "count": 175,
+  "updated": "2026-12-21T14:12:22.982Z",
+  "count": 176,
   "counts": {
-    "live": 129,
+    "live": 130,
     "short": 37,
     "video": 9
   },
   "videos": [
     {
+      "id": "N9EMz8UBf9s",
+      "type": "live",
+      "title": "LET'S SEE WHAT DIAMOND IS ABOUT | 🔴LIVE VALORANT",
+      "views": 101,
+      "published": "2026-12-20T21:12:17.246Z",
+      "seconds": 15721,
+      "thumb": "https://i.ytimg.com/vi/N9EMz8UBf9s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQrIhoJp3dbACzGzd_qqzR7DOFrw"
+    },
+    {
       "id": "dxNEmMuGBVM",
       "type": "live",
       "title": "RETURNING TO GENSHIN AFTER A YEAR OR SO | 🔴LIVE GENSHIN IMPACT",
-      "views": 79,
+      "views": 81,
       "published": "2026-12-19T15:37:37.236Z",
       "seconds": 7817,
       "thumb": "https://i.ytimg.com/vi/dxNEmMuGBVM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPNhCZXvH4tv3Rea9Q19N_JkFn9A"
@@ -24,7 +33,7 @@
       "id": "dbm-cZd8yps",
       "type": "live",
       "title": "huss huss huss | 🔴LIVE VALORANT",
-      "views": 131,
+      "views": 132,
       "published": "2026-12-19T10:35:36.517Z",
       "seconds": 10845,
       "thumb": "https://i.ytimg.com/vi/dbm-cZd8yps/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlJ6Ssd71y9VXNBHgdsVc34hmzig"
@@ -33,7 +42,7 @@
       "id": "MITH0Zdhbrs",
       "type": "live",
       "title": "CAN I GET A HOOYAH| 🔴LIVE VALORANT",
-      "views": 73,
+      "views": 74,
       "published": "2026-12-18T20:28:36.517Z",
       "seconds": 12754,
       "thumb": "https://i.ytimg.com/vi/MITH0Zdhbrs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiTSKrb7T9PQ83FegGnLiDCFkR2Q"
@@ -60,7 +69,7 @@
       "id": "uhD67pBC0_o",
       "type": "live",
       "title": "LARPING VALORANT | 🔴LIVE VALORANT WITH @SnigdhaStreams AND @gozyx1z ",
-      "views": 187,
+      "views": 188,
       "published": "2026-12-15T21:53:34.716Z",
       "seconds": 21200,
       "thumb": "https://i.ytimg.com/vi/uhD67pBC0_o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZrucJMDBGS2p7bWwV8uxIeXYfQg"
@@ -469,15 +478,6 @@
       "published": "2026-11-23T17:17:55.074Z",
       "seconds": 8587,
       "thumb": "https://i.ytimg.com/vi/-vdJiNjsQcI/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLC3fjKbTFUuEc1eRqp1ZPk-IJqJPA"
-    },
-    {
-      "id": "ZuMTGknokHM",
-      "type": "live",
-      "title": "MARVEL RIVALS LIVE(learning dd today)",
-      "views": 35,
-      "published": "2026-11-23T17:17:55.074Z",
-      "seconds": 6583,
-      "thumb": "https://i.ytimg.com/vi/ZuMTGknokHM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLA8AsooM5vl0lVXg9EnjemcTH-QlQ"
     },
     {
       "id": "jUKHO7u5K94",
@@ -1531,6 +1531,15 @@
       "published": "2026-07-08T21:26:32-07:00",
       "seconds": 27,
       "thumb": "https://i.ytimg.com/vi/tV66ZzE_Cto/oardefault.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLDeyHMRA3Hr_o7V6uBqxLdWu-Vl6Q"
+    },
+    {
+      "id": "ZuMTGknokHM",
+      "type": "live",
+      "title": "MARVEL RIVALS LIVE(learning dd today)",
+      "views": 35,
+      "published": "2026-07-06T17:32:17+00:00",
+      "seconds": 6582,
+      "thumb": "https://i.ytimg.com/vi/ZuMTGknokHM/maxresdefault.jpg?v=6a4be68e"
     },
     {
       "id": "eUGztzO2wyM",
