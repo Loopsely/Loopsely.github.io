@@ -3,19 +3,37 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-21T14:12:22.982Z",
-  "count": 176,
+  "updated": "2026-12-23T13:04:58.319Z",
+  "count": 178,
   "counts": {
-    "live": 130,
-    "short": 37,
+    "short": 38,
+    "live": 131,
     "video": 9
   },
   "videos": [
     {
+      "id": "jlguwTmn13s",
+      "type": "short",
+      "title": "TAKE OVER THE ROUND  #valorant #valorantclips #gaming",
+      "views": 0,
+      "published": "2026-12-23T13:04:58.318Z",
+      "seconds": 0,
+      "thumb": "https://i.ytimg.com/vi/jlguwTmn13s/oar1.jpg?sqp=-oaymwEdCJUDENAFSFWQAgHyq4qpAwwIARUAAIhCcAHAAQY=&rs=AOn4CLCas7YOlmmauFvxW1PyVuEjnlHPSw"
+    },
+    {
+      "id": "NAYIRSWX4k8",
+      "type": "live",
+      "title": "LOSING MY RANK AND MY WILL TO LIVE | 🔴LIVE VALORANT",
+      "views": 165,
+      "published": "2026-12-22T21:04:53.059Z",
+      "seconds": 26492,
+      "thumb": "https://i.ytimg.com/vi/NAYIRSWX4k8/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLA_8gdMlh9yzGVcQC8bMrljrJjUnQ"
+    },
+    {
       "id": "N9EMz8UBf9s",
       "type": "live",
       "title": "LET'S SEE WHAT DIAMOND IS ABOUT | 🔴LIVE VALORANT",
-      "views": 101,
+      "views": 97,
       "published": "2026-12-20T21:12:17.246Z",
       "seconds": 15721,
       "thumb": "https://i.ytimg.com/vi/N9EMz8UBf9s/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAQrIhoJp3dbACzGzd_qqzR7DOFrw"
@@ -24,7 +42,7 @@
       "id": "dxNEmMuGBVM",
       "type": "live",
       "title": "RETURNING TO GENSHIN AFTER A YEAR OR SO | 🔴LIVE GENSHIN IMPACT",
-      "views": 81,
+      "views": 92,
       "published": "2026-12-19T15:37:37.236Z",
       "seconds": 7817,
       "thumb": "https://i.ytimg.com/vi/dxNEmMuGBVM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAPNhCZXvH4tv3Rea9Q19N_JkFn9A"
@@ -33,7 +51,7 @@
       "id": "dbm-cZd8yps",
       "type": "live",
       "title": "huss huss huss | 🔴LIVE VALORANT",
-      "views": 132,
+      "views": 133,
       "published": "2026-12-19T10:35:36.517Z",
       "seconds": 10845,
       "thumb": "https://i.ytimg.com/vi/dbm-cZd8yps/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDlJ6Ssd71y9VXNBHgdsVc34hmzig"
@@ -42,7 +60,7 @@
       "id": "MITH0Zdhbrs",
       "type": "live",
       "title": "CAN I GET A HOOYAH| 🔴LIVE VALORANT",
-      "views": 74,
+      "views": 76,
       "published": "2026-12-18T20:28:36.517Z",
       "seconds": 12754,
       "thumb": "https://i.ytimg.com/vi/MITH0Zdhbrs/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDiTSKrb7T9PQ83FegGnLiDCFkR2Q"
@@ -51,7 +69,7 @@
       "id": "HXhIHLsBa5E",
       "type": "live",
       "title": "NO GYM SO VALORANT | 🔴LIVE VALORANT",
-      "views": 104,
+      "views": 105,
       "published": "2026-12-17T12:21:13.516Z",
       "seconds": 13167,
       "thumb": "https://i.ytimg.com/vi/HXhIHLsBa5E/hq720.jpg?v=6b23c3a9&sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBYcCOHzeeE4R45N9vrb3HdnO-I0A"
@@ -69,7 +87,7 @@
       "id": "uhD67pBC0_o",
       "type": "live",
       "title": "LARPING VALORANT | 🔴LIVE VALORANT WITH @SnigdhaStreams AND @gozyx1z ",
-      "views": 188,
+      "views": 191,
       "published": "2026-12-15T21:53:34.716Z",
       "seconds": 21200,
       "thumb": "https://i.ytimg.com/vi/uhD67pBC0_o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCZrucJMDBGS2p7bWwV8uxIeXYfQg"
@@ -87,7 +105,7 @@
       "id": "xN0jRYGwq2w",
       "type": "live",
       "title": "IN THIS TOWN I ALWAYS DE-RANK | 🔴LIVE VALORANT",
-      "views": 112,
+      "views": 113,
       "published": "2026-12-13T11:53:37.947Z",
       "seconds": 10555,
       "thumb": "https://i.ytimg.com/vi/xN0jRYGwq2w/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBqLzl_8DDgiUrvnYBhjg6gQg4KgB&rs=AOn4CLCMK2JR7QHtEriVUNRJ7IeP4Z6UeQ"
@@ -627,7 +645,7 @@
       "id": "sd6LM7n1CK0",
       "type": "live",
       "title": "LORT LIVE (duoing with my parents's older offspring)",
-      "views": 12,
+      "views": 13,
       "published": "2026-11-23T17:17:54.873Z",
       "seconds": 11350,
       "thumb": "https://i.ytimg.com/vi/sd6LM7n1CK0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLD7jj7Ey4UzxwnI_Eb5WSX9hBCyGw"
@@ -933,7 +951,7 @@
       "id": "elighAwKE_0",
       "type": "live",
       "title": "MINECRAFT ON LOW CORTISOL WITH @SnigdhaStreams | LIVE",
-      "views": 78,
+      "views": 79,
       "published": "2026-10-09T15:41:21+00:00",
       "seconds": 7200,
       "thumb": "https://i.ytimg.com/vi/elighAwKE_0/maxresdefault.jpg?v=6ac90b0d"
@@ -1149,7 +1167,7 @@
       "id": "4TNObIfsOag",
       "type": "video",
       "title": "Defeating Taurus, Shidou & Nue Malefact | Beast of Reincarnation Gameplay Part 5",
-      "views": 72,
+      "views": 73,
       "published": "2026-09-20T08:26:51-07:00",
       "seconds": 5649,
       "thumb": "https://i.ytimg.com/vi/4TNObIfsOag/maxresdefault.jpg"
@@ -1266,7 +1284,7 @@
       "id": "O-15ugaLf54",
       "type": "video",
       "title": "Stop Dying to the Tiger Bosses! Complete Combat Guide | Black Myth: Wukong #BlackMythWukong",
-      "views": 324,
+      "views": 326,
       "published": "2026-09-11T07:12:21-07:00",
       "seconds": 781,
       "thumb": "https://i.ytimg.com/vi/O-15ugaLf54/maxresdefault.jpg"
