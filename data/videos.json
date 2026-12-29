@@ -3,19 +3,28 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-28T15:39:02.343Z",
-  "count": 182,
+  "updated": "2026-12-29T14:31:37.891Z",
+  "count": 183,
   "counts": {
-    "live": 135,
+    "live": 136,
     "short": 38,
     "video": 9
   },
   "videos": [
     {
+      "id": "loVCA7RauW0",
+      "type": "live",
+      "title": "FOREST WITH THE GANG PART 3 | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
+      "views": 39,
+      "published": "2026-12-28T18:31:32.573Z",
+      "seconds": 8524,
+      "thumb": "https://i.ytimg.com/vi/loVCA7RauW0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnLXN1EgLlJhP-5CLxWrPh7vTaUw"
+    },
+    {
       "id": "y-sJL5MGeEY",
       "type": "live",
       "title": "WE ARE BACK AND SO IS MY NET | 🔴LIVE VALORANT",
-      "views": 20,
+      "views": 38,
       "published": "2026-12-28T14:33:16.252Z",
       "seconds": 4577,
       "thumb": "https://i.ytimg.com/vi/y-sJL5MGeEY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFma_QwBZz2imzllz0BQ-JyI-KVA"
@@ -24,7 +33,7 @@
       "id": "yVmX0G8NBoE",
       "type": "live",
       "title": "TESTING MY WILL TO LIVE |🔴LIVE VALORANT",
-      "views": 60,
+      "views": 67,
       "published": "2026-12-28T13:33:16.252Z",
       "seconds": 17277,
       "thumb": "https://i.ytimg.com/vi/yVmX0G8NBoE/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLDbNv26smIiNMeMwnP3sG8CYyV5wg"
@@ -33,7 +42,7 @@
       "id": "XoglHg8E8Nk",
       "type": "live",
       "title": "FOREST WITH THE GANG PART 2 | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
-      "views": 47,
+      "views": 60,
       "published": "2026-12-27T20:33:16.252Z",
       "seconds": 10844,
       "thumb": "https://i.ytimg.com/vi/XoglHg8E8Nk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNHfH99zBSK2G0npRBBtgqJNVXXQ"
@@ -42,7 +51,7 @@
       "id": "nRgyDvSWi9o",
       "type": "live",
       "title": "FOREST WITH THE GANG | 🔴LIVE THE FOREST",
-      "views": 67,
+      "views": 72,
       "published": "2026-12-26T20:39:29.360Z",
       "seconds": 12791,
       "thumb": "https://i.ytimg.com/vi/nRgyDvSWi9o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCOva0Z60IJGzt2HEYNPzL-vvhSMA"
@@ -78,7 +87,7 @@
       "id": "dxNEmMuGBVM",
       "type": "live",
       "title": "RETURNING TO GENSHIN AFTER A YEAR OR SO | 🔴LIVE GENSHIN IMPACT",
-      "views": 95,
+      "views": 96,
       "published": "2026-12-19T12:35:16+00:00",
       "seconds": 7817,
       "thumb": "https://i.ytimg.com/vi/dxNEmMuGBVM/maxresdefault.jpg?v=6b2679f4"
@@ -177,7 +186,7 @@
       "id": "YfXliXRYGP4",
       "type": "live",
       "title": "ALL YOU NEED IS VALORANT |🔴LIVE VALORANT",
-      "views": 252,
+      "views": 255,
       "published": "2026-12-09T17:25:40+00:00",
       "seconds": 23485,
       "thumb": "https://i.ytimg.com/vi/YfXliXRYGP4/maxresdefault.jpg?v=6b198f03"
@@ -393,7 +402,7 @@
       "id": "d80n_ufWIIw",
       "type": "live",
       "title": "LORT \"ENDLESS THIRST UPDATE\" Update is here | LIVE | #LORT #LORTUpdate #Roguelite",
-      "views": 98,
+      "views": 100,
       "published": "2026-10-29T05:51:47+00:00",
       "seconds": 8703,
       "thumb": "https://i.ytimg.com/vi/d80n_ufWIIw/maxresdefault.jpg?v=6ae2dee3"
