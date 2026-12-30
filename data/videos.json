@@ -3,19 +3,28 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-29T14:31:37.891Z",
-  "count": 183,
+  "updated": "2026-12-30T13:39:28.630Z",
+  "count": 184,
   "counts": {
-    "live": 136,
+    "live": 137,
     "short": 38,
     "video": 9
   },
   "videos": [
     {
+      "id": "tJ-ToDV57XM",
+      "type": "live",
+      "title": "FOREST WITH THE GANG FINAL PART | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
+      "views": 26,
+      "published": "2026-12-29T17:39:22.868Z",
+      "seconds": 6777,
+      "thumb": "https://i.ytimg.com/vi/tJ-ToDV57XM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAj4QKuGYlzUo2s0OwOTf7URGla4g"
+    },
+    {
       "id": "loVCA7RauW0",
       "type": "live",
       "title": "FOREST WITH THE GANG PART 3 | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
-      "views": 39,
+      "views": 38,
       "published": "2026-12-28T18:31:32.573Z",
       "seconds": 8524,
       "thumb": "https://i.ytimg.com/vi/loVCA7RauW0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnLXN1EgLlJhP-5CLxWrPh7vTaUw"
@@ -42,7 +51,7 @@
       "id": "XoglHg8E8Nk",
       "type": "live",
       "title": "FOREST WITH THE GANG PART 2 | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
-      "views": 60,
+      "views": 62,
       "published": "2026-12-27T20:33:16.252Z",
       "seconds": 10844,
       "thumb": "https://i.ytimg.com/vi/XoglHg8E8Nk/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCNHfH99zBSK2G0npRBBtgqJNVXXQ"
@@ -51,7 +60,7 @@
       "id": "nRgyDvSWi9o",
       "type": "live",
       "title": "FOREST WITH THE GANG | 🔴LIVE THE FOREST",
-      "views": 72,
+      "views": 73,
       "published": "2026-12-26T20:39:29.360Z",
       "seconds": 12791,
       "thumb": "https://i.ytimg.com/vi/nRgyDvSWi9o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCOva0Z60IJGzt2HEYNPzL-vvhSMA"
@@ -186,7 +195,7 @@
       "id": "YfXliXRYGP4",
       "type": "live",
       "title": "ALL YOU NEED IS VALORANT |🔴LIVE VALORANT",
-      "views": 255,
+      "views": 258,
       "published": "2026-12-09T17:25:40+00:00",
       "seconds": 23485,
       "thumb": "https://i.ytimg.com/vi/YfXliXRYGP4/maxresdefault.jpg?v=6b198f03"
@@ -897,7 +906,7 @@
       "id": "O-15ugaLf54",
       "type": "video",
       "title": "Stop Dying to the Tiger Bosses! Complete Combat Guide | Black Myth: Wukong #BlackMythWukong",
-      "views": 326,
+      "views": 327,
       "published": "2026-09-11T07:12:21-07:00",
       "seconds": 781,
       "thumb": "https://i.ytimg.com/vi/O-15ugaLf54/maxresdefault.jpg"
