@@ -3,19 +3,28 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2026-12-30T13:39:28.630Z",
-  "count": 184,
+  "updated": "2026-12-31T13:53:06.241Z",
+  "count": 185,
   "counts": {
-    "live": 137,
+    "live": 138,
     "short": 38,
     "video": 9
   },
   "videos": [
     {
+      "id": "fRf5lF1QXkc",
+      "type": "live",
+      "title": "YAS QUEEN  | 🔴LIVE VALORANT",
+      "views": 139,
+      "published": "2026-12-30T22:53:01.138Z",
+      "seconds": 25598,
+      "thumb": "https://i.ytimg.com/vi/fRf5lF1QXkc/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBe5ngnTlpMrN8uPbLth0s3jtwLeQ"
+    },
+    {
       "id": "tJ-ToDV57XM",
       "type": "live",
       "title": "FOREST WITH THE GANG FINAL PART | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
-      "views": 26,
+      "views": 30,
       "published": "2026-12-29T17:39:22.868Z",
       "seconds": 6777,
       "thumb": "https://i.ytimg.com/vi/tJ-ToDV57XM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAj4QKuGYlzUo2s0OwOTf7URGla4g"
@@ -24,7 +33,7 @@
       "id": "loVCA7RauW0",
       "type": "live",
       "title": "FOREST WITH THE GANG PART 3 | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
-      "views": 38,
+      "views": 39,
       "published": "2026-12-28T18:31:32.573Z",
       "seconds": 8524,
       "thumb": "https://i.ytimg.com/vi/loVCA7RauW0/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCnLXN1EgLlJhP-5CLxWrPh7vTaUw"
@@ -33,7 +42,7 @@
       "id": "y-sJL5MGeEY",
       "type": "live",
       "title": "WE ARE BACK AND SO IS MY NET | 🔴LIVE VALORANT",
-      "views": 38,
+      "views": 39,
       "published": "2026-12-28T14:33:16.252Z",
       "seconds": 4577,
       "thumb": "https://i.ytimg.com/vi/y-sJL5MGeEY/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLBFma_QwBZz2imzllz0BQ-JyI-KVA"
@@ -60,7 +69,7 @@
       "id": "nRgyDvSWi9o",
       "type": "live",
       "title": "FOREST WITH THE GANG | 🔴LIVE THE FOREST",
-      "views": 73,
+      "views": 75,
       "published": "2026-12-26T20:39:29.360Z",
       "seconds": 12791,
       "thumb": "https://i.ytimg.com/vi/nRgyDvSWi9o/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLCOva0Z60IJGzt2HEYNPzL-vvhSMA"
@@ -69,7 +78,7 @@
       "id": "NAYIRSWX4k8",
       "type": "live",
       "title": "LOSING MY RANK AND MY WILL TO LIVE | 🔴LIVE VALORANT",
-      "views": 169,
+      "views": 170,
       "published": "2026-12-22T13:39:06+00:00",
       "seconds": 26492,
       "thumb": "https://i.ytimg.com/vi/NAYIRSWX4k8/maxresdefault.jpg?v=6b2a7d65"
@@ -195,7 +204,7 @@
       "id": "YfXliXRYGP4",
       "type": "live",
       "title": "ALL YOU NEED IS VALORANT |🔴LIVE VALORANT",
-      "views": 258,
+      "views": 259,
       "published": "2026-12-09T17:25:40+00:00",
       "seconds": 23485,
       "thumb": "https://i.ytimg.com/vi/YfXliXRYGP4/maxresdefault.jpg?v=6b198f03"
