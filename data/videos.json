@@ -3,14 +3,23 @@
   "channelTitle": "Loopsely",
   "subscribers": null,
   "source": "scrape",
-  "updated": "2027-01-01T14:29:16.515Z",
-  "count": 186,
+  "updated": "2027-01-02T12:59:36.476Z",
+  "count": 187,
   "counts": {
-    "live": 139,
+    "live": 140,
     "short": 38,
     "video": 9
   },
   "videos": [
+    {
+      "id": "64Ii-L2o8Yo",
+      "type": "live",
+      "title": "FIRST STREAM OF THE YEAR | 🔴LIVE VALORANT",
+      "views": 144,
+      "published": "2027-01-01T22:59:31.235Z",
+      "seconds": 22081,
+      "thumb": "https://i.ytimg.com/vi/64Ii-L2o8Yo/hq720.jpg?sqp=-oaymwEgCNAFEJQDSFXyq4qpAxIIARUAAIhCGAFwAcABBrgC9xg=&rs=AOn4CLCSBf31GOZKwBC7lCvSS5cPk_9dQQ"
+    },
     {
       "id": "RsLHSYx63nQ",
       "type": "live",
@@ -33,7 +42,7 @@
       "id": "tJ-ToDV57XM",
       "type": "live",
       "title": "FOREST WITH THE GANG FINAL PART | 🔴LIVE THE FOREST WITH @SnigdhaStreams",
-      "views": 34,
+      "views": 38,
       "published": "2026-12-29T17:39:22.868Z",
       "seconds": 6777,
       "thumb": "https://i.ytimg.com/vi/tJ-ToDV57XM/hq720.jpg?sqp=-oaymwEcCNAFEJQDSFXyq4qpAw4IARUAAIhCGAFwAcABBg==&rs=AOn4CLAj4QKuGYlzUo2s0OwOTf7URGla4g"
@@ -123,7 +132,7 @@
       "id": "dbm-cZd8yps",
       "type": "live",
       "title": "huss huss huss | 🔴LIVE VALORANT",
-      "views": 133,
+      "views": 135,
       "published": "2026-12-19T07:34:43+00:00",
       "seconds": 10840,
       "thumb": "https://i.ytimg.com/vi/dbm-cZd8yps/maxresdefault.jpg?v=6b263381"
@@ -213,7 +222,7 @@
       "id": "YfXliXRYGP4",
       "type": "live",
       "title": "ALL YOU NEED IS VALORANT |🔴LIVE VALORANT",
-      "views": 260,
+      "views": 262,
       "published": "2026-12-09T17:25:40+00:00",
       "seconds": 23485,
       "thumb": "https://i.ytimg.com/vi/YfXliXRYGP4/maxresdefault.jpg?v=6b198f03"
@@ -591,7 +600,7 @@
       "id": "elighAwKE_0",
       "type": "live",
       "title": "MINECRAFT ON LOW CORTISOL WITH @SnigdhaStreams | LIVE",
-      "views": 79,
+      "views": 81,
       "published": "2026-10-09T15:41:21+00:00",
       "seconds": 7200,
       "thumb": "https://i.ytimg.com/vi/elighAwKE_0/maxresdefault.jpg?v=6ac90b0d"
@@ -1311,7 +1320,7 @@
       "id": "G5a1yg_46b0",
       "type": "video",
       "title": "BLACK MYTH: WUKONG - EASILY CLEAR GAUNTLET OF LEGENDS",
-      "views": 8800,
+      "views": 8900,
       "published": "2026-07-29T01:20:02-07:00",
       "seconds": 1104,
       "thumb": "https://i.ytimg.com/vi/G5a1yg_46b0/maxresdefault.jpg"
